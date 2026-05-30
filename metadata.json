@@ -1,0 +1,6 @@
+{
+  "name": "Swara Sangraha",
+  "description": "An offline-first, minimalist Kannada song lyric library featuring quick search, alphabet indexes, favorites, editable lyrics, and local premium options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
